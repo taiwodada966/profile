@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+        <img src="./pp/j-hope-announces-first-ever-solo-tour-with-dates-in-Asia-and-North-America-in-2025.jpg" alt="Profile Picture" class="profile-image">
+        <h1 class="profile-name">TAIWO D</h1>
+        <p class="profile-bio">• WEB DEV • LEARNER</p>
+        <p class="bio-text-box">Web dev learner with quiet energy. I like music, simple vibes, and minding my business</p>
+ 
+        <div class="skills-box">
+            <h3>SKILLS & TOOLS</h3>
+            <ul>
+                <li>• HTML</li>
+                <li>• CSS</li>
+                <li>• JavaScript</li>
+                <li>• Learning how websites work</li>
+                <li>• Following Tutorials</li>
+            </ul>
+        </div>
+
+        <div class="contact-box">
+            <h3>CONTACT INFO:</h3>
+            <p>EMAIL: <strong>taiwod966@gmail.com</strong></p>
+            <p>PHONE: <strong>09117136152</strong></p>
+        </div>
+        <h3>Find me online:
+        <div class="icons">
+            <div>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/justme_taiwo" target="_blank" rel="noopener">
+                        <img class="img1" src="./pp/instagram-brands-solid.png" alt="">
+                        <h2>Instagram</h2>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li>
+                        <a href="https://www.snapchat.com/justme_taiwo" target="_blank" rel="noopener">
+                        <img class="img2" src="./pp/snapchat-brands-solid.png" alt="">
+                        <h2>Snapchat</h2>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li>
+                        <a href="https://pin.it/5i7Z0raRl" target="_blank" rel="noopener">
+                        <img class="img3" src="./pp/pinterest-brands-solid.png" alt="">
+                        <h2>Pinterest</h2>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+               <ul>
+                <li>
+                    <a href="https://www.twitter.com/justme_taiwo" target="_blank" rel="noopener">
+                        <img class="img4" src="./pp/x-twitter-brands-solid.png" alt="">
+                        <h2>Twitter</h2>
+                    </a>
+                </li>
+               </ul>
+            </div>
+        </div>
+        </h3>
+        </div>
+    </div>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: poppins, sans-serif;
+        }
+        body{
+            background: linear-gradient(135deg, #c99352, #6e496e , #c74e1a);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: gradientFlow 15s ease infinite;
+            background-size: 300% 300%;
+        }
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .container{
+            width: 100%;
+            max-width: 380px;
+            padding: 0px;
+        }
+        .profile-card{
+            background-color: rgba(202, 15, 202, 0.1);
+            border-radius: 18px;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+        }
+        .profile-image{
+            width: 95px;
+            height: 95px;
+            border-radius: 100%;
+            object-fit: cover;
+            margin-bottom: 10px;
+            border: 3px solid #b89b8f;
+        }
+        .profile-name{
+            font-size: 22px;
+            margin-bottom: 4px;
+        }
+        .profile-bio{
+            font-size: 14px;
+            margin-bottom: 15px;
+        } 
+        .bio-text-box{
+            background-color: rgba(92, 9, 92, 0.486);
+            font-size: 13px;
+            padding: 12px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+        .skills-box,
+        .contact-box{
+            background-color: rgba(92, 9, 92, 0.486);
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .skills-box h3,
+        .contact-box h3{
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        .skills-box ul li{
+            list-style: none;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        .contact-box p{
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        .icons{
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        .icons a{
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 40px;
+        }
+        .icons li{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .icons h2 {
+            font-size: 9px;
+            color: purple;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        .icons ul li:hover h2{
+            color: #c8a2c8;
+            cursor: pointer;
+        }
+        .img1, .img2, .img3, .img4{
+            width: 25px;
+            height: 25px;
+        }
+    </style>
+</body>
+</html>
